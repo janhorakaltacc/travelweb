@@ -1,0 +1,599 @@
+:root {
+    --White: hsl(0, 0%, 100%);
+    --Black: hsl(0, 0%, 0%);
+    --Salmon: #f67b6f;
+    --Grey: #d3e1e0;
+    --Moss: #476160;
+}
+
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+}
+
+.Phone-container{
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("imgs/forestfog.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.Phone {
+    position: absolute;
+    top:50%;
+    left:35%;
+}
+
+.Phone img {
+    width: 520px;
+    height: 520px;
+}
+
+h1 {
+    position: absolute;
+    top: 20%;
+    left: 32%;
+    text-align: center;
+    font-size: 60px;
+    font-family: Playfere, serif;
+}
+
+.Motto-text h3{
+    position: absolute;
+    top: 17%;
+    left: 40%;
+    font-size: 20px;
+    font-family: Montserra, sans-serif;
+}
+
+.Motto-text button{
+    position: absolute;
+    top: 38%;
+    left: 45%;
+}
+
+button {
+    width: 145px;
+    height: 45px;
+    border-radius: 15px;
+    font-size: 20px;
+    color: var(--White);
+    background-color: var(--Salmon);
+    border-style: none;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.News-container{
+    background-color: var(--Salmon);
+    position: relative;
+    padding-bottom: 150px;
+}
+
+.News-container h2 {
+    display: flex;
+    justify-content: center;
+    color: var(--White);
+    font-size: 48px;
+    margin: 0;
+    padding-bottom: 20px;
+    padding-top: 100px;
+}
+
+.News-container button {
+    position: absolute;
+    bottom: 13%;
+    left: 45%;
+    border-style: solid;
+    border-color: var(--White);
+}
+
+.News-container button:hover {
+    background-color: var(--White);
+    color: var(--Salmon);
+}
+
+.Headline-container{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.Headline{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--White);
+    padding: 30px 20px;
+    border-radius: 15px;
+    margin: 20px;
+    max-width: 380px;
+
+}
+
+.Headline img{
+    width: 380px;
+    height: 300px;
+}
+
+.Travel-container {
+    background-color: var(--Grey);
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-bottom: 400px;
+}
+
+
+.Travel {
+    position: relative;
+    background-color: var(--White);
+    border-radius: 15px;
+    max-width: 500px;
+    padding-top: 20px;
+    padding-left: 270px;
+    padding-bottom: 20px;
+    top: 50%;
+    left: 30%;
+}
+
+.Travel h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    margin: 0;
+}
+
+.Travel p {
+    font-size: 18px;
+    padding-right: 20px;
+}
+
+.child {
+    position: absolute;
+    top: 10%;
+    left: -30%;
+}
+
+.child img{
+    border-radius: 50%;
+    width: 480px;
+    height: 480px;
+}
+
+.ping {
+    position: absolute;
+    bottom: -130%;
+    left: 10%;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    background-color: var(--Salmon);
+}
+
+
+.Cards-container {
+    position: relative;
+    width: 100%;
+    min-height: 120vh;
+    background-image: url("imgs/foggytrees.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card {
+    position: relative;
+    text-align: center;
+    padding: 16px;
+    border-radius: 10px;
+    margin: 0;
+    background-color: white;
+    width: 160px;
+    height: 160px;
+}
+
+.Green-ball{
+    background-color: var(--Grey);
+    position: absolute;
+    top: 9%;
+    left: 23%;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.card i {
+    color: var(--Moss);
+    font-size: 40px;
+    margin-top: 32px;
+    position: relative;
+    margin-right: 4px;
+}
+
+.card p {
+    color: var(--Moss);
+    font-size: 18px;
+    font-family: Montserrat, sans-serif;
+    margin-top: 50px;
+}
+
+.row{
+    display: flex;
+    justify-content: center;
+    gap: 42px;
+    margin-bottom: 42px;
+}
+
+.individual-cards{
+    position: absolute;
+    top: 10%;
+    right: 15%;
+}
+
+
+
+
+.White-background{
+    position: relative;
+    width: 100%;
+    height: 1000px;
+}
+
+.Salmon-box{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: var(--Salmon);
+    width: 60%;
+    height: 448px;
+}
+
+.Grey-box{
+    position: absolute;
+    top: 20%;
+    right: 0;
+    background-color: var(--Grey);
+    width: 40%;
+    height: 348px;
+}
+
+.Green-box{
+    position: absolute;
+    top: 45%;
+    right: 20%;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 50px;
+    padding: 30px;
+    background-color: var(--Moss);
+    max-width: 24%;
+    height: 348px;
+    text-align: center;
+}
+
+.Green-box h2 {
+    color: var(--White);
+    font-size: 36px;
+    margin: 0;
+}
+
+.Green-box p{
+    color: var(--White);
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+.Text-box {
+    position: absolute;
+    bottom: 10%;
+    left: 20%;
+    max-width: 380px;
+    text-align: center;
+    line-height: 1.5;
+    font-size: 24px;
+}
+
+.Mountains {
+    position: absolute;
+    z-index: 1;
+    top: 10%;
+    left: 30%;
+}
+
+.Mountains img {
+    border-radius: 50%;
+    width: 530px;
+    height: 530px;
+}
+
+
+.Green-bg{
+    position: relative;
+    width: 100%;
+    height: 1000px;
+    background-color: var(--Moss);
+}
+
+.White-box{
+    position: absolute;
+    bottom: 22%;
+    right: 20%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 50px;
+    padding: 30px;
+    background-color: var(--White);
+    max-width: 24%;
+    height: 348px;
+    text-align: center;
+}
+
+.White-box h2 {
+    font-size: 46px;
+    margin: 0;
+}
+
+.White-box-box p{
+    line-height: 2;
+    font-size: 20px;
+}
+
+.Mountains-trees{
+    position: absolute;
+    top: 8%;
+    right: 30%;
+}
+
+.Mountains-trees img{
+    border-radius: 50%;
+    border: 20px solid var(--Salmon );
+    width: 530px;
+    height: 530px;
+}
+
+.Forest-fog{
+    position: absolute;
+    bottom: 25%;
+    left: 22%;
+}
+
+.Forest-fog img{
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+}
+
+.Ring {
+    position: absolute;
+    bottom: 6%;
+    left: 35%;
+    border-radius: 50%;
+    border: 40px solid var(--Salmon);
+    width: 150px;
+    height: 150px;
+    background-color: var(--Moss);
+}
+
+.Ring-small{
+    position: absolute;
+    bottom: 20%;
+    left: 15%;
+    border-radius: 50%;
+    border: 20px solid var(--Salmon);
+    width: 75px;
+    height: 75px;
+    background-color: var(--Moss);
+}
+
+.about-container{
+    display: flex;
+    width: 100%;
+    height: 700px;
+    color: var(--White);
+    background-color: var(--Salmon);
+}
+
+.Left-side {
+    text-align: start;
+    border-radius: 50px;
+    margin: 30px;
+    padding: 30px;
+    max-width: 50%;
+    height: 500px;
+}
+
+.Left-side h2 {
+    font-size: 50px;
+    font-family: 'Playfair Display', serif;
+}
+
+.Left-side p {
+    margin: 0;
+    font-size: 20px;
+    font-family: Montserrat, sans-serif
+}
+
+.Right-side {
+    border-radius: 50px;
+    margin: 30px;
+    padding: 30px;
+    max-width: 50%;
+    height: 500px;
+    text-align: center;
+}
+
+.Right-side p {
+    text-align: start;
+    margin-top: 0;
+    margin-bottom: 50px;
+    font-size: 20px;
+    line-height: 2;
+    font-family: Open Sans, sans-serif;
+}
+
+.Percentage {
+    border-radius: 50px;
+    padding: 20px;
+    max-width: 50%;
+    text-align: center;
+}
+
+.Percentage h3{
+    margin: 0;
+    font-size: 72px;
+    font-family: Montserrat, sans-serif;
+}
+
+.Percentage p {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0;
+    font-size: 14px;
+    line-height: 2;
+    font-family: Open Sans, sans-serif;
+}
+
+.Percentage-flex{
+    display: flex;
+}
+
+.Newsletter-container {
+    position: relative;
+    background: var(--Grey);
+    width: 100%;
+    height: 1500px;
+}
+
+.Newsletter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    z-index: 2;
+    bottom: 10%;
+    right: 10%;
+    border-radius: 50px;
+    padding: 30px;
+    width: 636px;
+    height: 656px;
+    background-color: var(--White);
+}
+
+.Newsletter h2 {
+    font-size: 48px;
+    font-family: 'Playfair Display', serif;
+    margin-right: 15px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.Newsletter h3 {
+    font-size: 16px;
+}
+
+
+.Label input {
+    width: 80%;
+    border: none;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 15px;
+    color: var(--Black);
+    background-color: var(--Grey);
+}
+
+.Message textarea {
+    width: 80%;
+    height: 150px;
+    text-align: start;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    color: var(--Black);
+    background-color: var(--Grey);
+}
+
+.Submit {
+    margin-top: 20px;
+    width: 82%;
+    height: 85px;
+    border-radius: 15px;
+    border-style: none;
+    font-size: 20px;
+    color: var(--White);
+    background-color: var(--Salmon);
+}
+
+.Submit:hover {
+    background-color: var(--Black);
+    color: var(--White);
+}
+
+.Lake{
+    position: absolute;
+    top: 8%;
+    left: 10%;
+    z-index: 1;
+}
+
+.Lake img{
+    width: 770px;
+    height: 770px;
+    border-radius: 50%;
+    border: 20px solid var(--Salmon );
+}
+
+.Ring2 {
+    position: absolute;
+    top: 3%;
+    left: 50%;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 50px solid var(--Salmon);
+    background-color: var(--Grey);
+}
+
+.Ring-small2 {
+    position: absolute;
+    bottom: 20%;
+    left: 25%;
+    border: 30px solid var(--Salmon);
+    height: 105px;
+    width: 105px;
+    border-radius: 50%;
+    background-color: var(--Grey);
+}
+
+.ping2 {
+    position: absolute;
+    z-index: 2;
+    border-radius: 50%;
+    bottom: 34%;
+    left: 10%;
+    width: 250px;
+    height: 250px;
+    background-color: var(--Salmon);
+}
+
+.footer p{
+    display: flex;
+    justify-content: center;
+    color: var(--White);
+    background-color: var(--Black);
+    margin: 0;
+    padding: 40px;
+}
